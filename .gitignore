@@ -18,10 +18,25 @@ Thumbs.db
 # Logs
 *.log
 
-# Data
-data/raw/*
-!data/raw/.gitkeep
-
-results/*
-!results/figures/.gitkeep
-!results/tables/.gitkeep
+# LaTeX build files
+*.aux
+*.bcf
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.glo
+*.glg
+*.gls
+*.ist
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.thm
+*.acn
+*.acr
+*.alg

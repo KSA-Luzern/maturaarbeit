@@ -1,0 +1,107 @@
+% !TeX document-id = {8d7b2540-0846-4261-a325-9c5cc4414fc1}
+% !TEX TS-program = XeLaTeX
+% Hauptdatei des Berichts: aus diesem Ordner kompilieren
+% !TEX encoding = UTF-8 Unicode
+% Version 2022-12-10, C. von Arx
+
+\documentclass[12pt, german]{scrartcl}   % für deutsche MA
+%\documentclass[12pt, english]{scrartcl} % für englische MA 
+
+%___________________________ Auswahl Definitionen des Literaturverzeichnisses
+% eine Option als Zahl auswählen
+\def\maZitierweise{0} %
+	             % 0 Quellen AutorIn, Jahr (runde Klammern bei \parencite oder \citep}
+	             % 1 Quellen AutorIn, Jahr (eckige Klammern bei \parencite oder \citep}
+	             % 2 von der Chemie bevorzugt
+	             % 3 Quellen mit Nummern 
+	
+\def\maQuellendatei{Quellen.bib} % Name der Datei, welche die Quellen enthält
+%___________________________ 
+
+\usepackage{KSA-report}[2022/12/10]  % KSA Vorlage, enthält die gängigsten Pakete   
+
+%___________________________ Definitionen von Glossar ________________________
+%\usepackage[]{glossaries}	        % keine Seitenangaben im Glossar, ohne separates Acronymverzeichnis
+\usepackage[acronym]{glossaries}	% keine Seitenangaben im Glossar, mit separatem Acronymverzeichnis
+\makeglossaries
+\input{Glossar}                     % greift auf Glossar.tex zu, worin alle Glossareinträge definiert sind
+
+%___________________________ Optionen  _______________________________________
+%\hypersetup{allcolors=black} % für den Papierausdruck
+\setlength\parskip{2.5ex}     % Abstand zwischen zwei Paragraphen
+\setlength\parindent{0em}     % Einzug eines neuen Paragraphen
+
+%___________________________ Definitionen von Textbausteinen _________________
+\def\BILDER{Bilder/}    % Ordner, wo alle Bilder abgelegt sind.
+\input{metadata}
+%_____________________________________________________________________________
+%_____________________________________________________________________________
+
+\pagenumbering{Roman}
+\setcounter{page}{0}
+\begin{document}
+
+%________________________ Titelseite _________________________________________
+\SimpleFrontPagefalse % wird auskommentiert für selbstgestaltetes Titelbild
+\ifSimpleFrontPage
+	\titlehead{\Large
+	\begin{center}
+		\includegraphics[width=0.7\textwidth]\maTitelbild
+	\end{center}
+	%\centerline{\hrulefill} 
+	\bigskip
+	\subject{\Maturaarbeit \vspace{1cm}}
+	\title{\maTitel\vspace{1.5cm}}
+	\author{\maAutorIn\maKlasse}
+	\date{\today}
+	\publishers{\bigskip {\large \maBetr \maBetreuung}
+	%\maDictum 			% Zitat kann auskommentiert werden.
+	}
+	\maketitle
+\else   
+	\AddToShipoutPicture*{\BackgroundPic}% Definition siehe KSA.sty (ab Linie 220)
+\fi
+\thispagestyle{empty}
+%________________________ Abstract    ________________________________________
+\begin{abstract}
+	\include{00-Abstract} 	% Name des Files
+\end{abstract}
+\newpage
+%________________________ Tips        ________________________________________
+\include{tips}          % wird auskommentiert, sobald nicht mehr gebraucht
+%________________________ Inhaltsverzeichnis    ______________________________
+\tableofcontents
+\newpage
+\pagenumbering{arabic}
+%________________________ Kapitel    _________________________________________
+ 
+\include{01-Einleitung-Vorwort}		% Name des Files
+
+\include{02-Theorie-Grundlagen}
+\include{03-Methoden-Vorgehen}		% Name des Files
+
+\include{04-Ergebnisse}	        % Name des Files
+
+\include{05-Diskussion}	        % Name des Files
+
+\include{06-Reflexion-Ausblick}		% Name des Files
+
+%________________________ Quellen    _________________________________________
+%\renewcommand\refname{Literaturverzeichnis} 
+ \printbibliography 
+
+%________________________ Abbildungsverzeichnis    ___________________________
+\BemerkungLoFig{Abbildungen ohne Quellenangaben wurden von der Autorin selbst erstellt.}
+\listoffigures
+
+%________________________ Tabellenverzeichnis    _____________________________
+\BemerkungLoTab{Sämtliche Tabellen wurden vom Autor selbst erstellt.} 
+\listoftables
+
+%________________________ Redlichkeitserklärung    ___________________________
+\include{Redlichkeit}     % Name des Files
+%________________________ Anhang    __________________________________________
+\appendix\newpage
+\include{Anhang}		% Name des Files
+\end{document}
+

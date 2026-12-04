@@ -1,0 +1,67 @@
+% !TEX TS-program = XeLaTeX
+% !TEX encoding = UTF-8 Unicode
+% Hauptdatei der Präsentation: aus diesem Ordner kompilieren
+\documentclass[11pt,german,aspectratio=169]{beamer}
+\usepackage{KSA-beamer}
+
+% Die persönlichen Angaben werden mit dem Bericht geteilt.
+% Der relative Pfad gilt, wenn diese Datei aus Praesentation/ kompiliert wird.
+\def\BILDER{Bilder/}
+\input{../Bericht/metadata.tex}
+
+% Grundfarbe
+\def\myColor{blue!80!white!70!green}
+\setbeamercolor{structure}{fg=\myColor!65!black}
+
+\title{\maTitel}
+\author{\maAutorIn\maKlasse}
+\date{\maDate}
+
+\begin{document}
+
+\frame{\titlepage}
+
+\begin{frame}
+  \frametitle{Inhalt}
+  \tableofcontents
+\end{frame}
+
+\section{Hintergrund und Motivation}
+\begin{frame}
+  \frametitle{Hintergrund und Motivation}
+  % Thema, Ausgangslage und Leitfrage vorstellen.
+  \begin{itemize}
+    \item Thema: \maTitel
+    \item Leitfrage: \maFRAGE
+  \end{itemize}
+\end{frame}
+
+\section{Vorgehen}
+\begin{frame}
+  \frametitle{Vorgehen}
+  % Methode, Untersuchungsdesign oder Arbeitsprozess erklären.
+\end{frame}
+
+\section{Ergebnisse}
+\begin{frame}
+  \frametitle{Ergebnisse}
+  % Die wichtigsten Ergebnisse mit Bildern, Tabellen oder Grafiken zeigen.
+\end{frame}
+
+\section{Schlussfolgerung und Ausblick}
+\begin{frame}
+  \frametitle{Schlussfolgerung und Ausblick}
+  % Leitfrage beantworten und weitere Schritte nennen.
+\end{frame}
+
+\section{Reflexion}
+\begin{frame}
+  \frametitle{Reflexion}
+  % Persönliche Erkenntnisse und Herausforderungen festhalten.
+\end{frame}
+
+\begin{frame}
+  \frametitle{Dank}
+\end{frame}
+
+\end{document}
