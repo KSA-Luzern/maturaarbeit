@@ -1,4 +1,5 @@
 % !TEX TS-program = XeLaTeX
+% !TeX recipe = KSA Präsentation: XeLaTeX
 % !TEX encoding = UTF-8 Unicode
 % Version 2024-11-20, Roel Zuidema
 % Adjusted 2026-12-10, Dario Gagulic
@@ -197,7 +198,7 @@ morekeywords={subsection, subsubsection, maFRAGE, maAutorIn, maOrt, maKlasse, ma
 	\url{https://sluz.sharepoint.com/sites/KSA-Maturaarbeit-LATEX} \\
 	Den Datei MA-Vorlage.zip herunterladen und extrahieren.	
 			\begin{description}
- 				\item[MA-Vorlage] {\tt{MA.tex}} mit \thisColor{\XeTeX}\ oder \thisColor{\XeLaTeX}\\ zum Laufen bringen
+ 				\item[Bericht] {\tt{Bericht/MA-bericht.tex}} mit \thisColor{\XeLaTeX}\ zum Laufen bringen
 			\end{description}
 	\begin{itemize}
 	%%\renewcommand{\labelitemi}{$\triangleright$}
@@ -245,7 +246,7 @@ morekeywords={subsection, subsubsection, maFRAGE, maAutorIn, maOrt, maKlasse, ma
 	\frametitle{Quellen}
 	\begin{itemize}
 	%%\renewcommand{\labelitemi}{$\triangleright$}
-		\item \LaTeX\ arbeitet mit \thisColor{Biber}\ zusammen. Quellen sind standardisiert erfasst:
+		\item Die Vorlage nutzt \thisColor{biblatex} mit \thisColor{Biber} (nicht BibTeX). Quellen sind standardisiert erfasst:
 	\lstinputlisting{bsp5.tex}
 	\item Erfassung geschieht mit Datenbankprogrammen:
 		\begin{description}
@@ -268,15 +269,15 @@ morekeywords={subsection, subsubsection, maFRAGE, maAutorIn, maOrt, maKlasse, ma
 
 \frame
 {
-	\frametitle{Quellen: Hinweis für das Setzen}
+	\frametitle{Quellen: Buildfolge für den Bericht}
 	
-	Für das Erstellen der Quellen braucht es mehrere Schritte
+	Für den Bericht \texttt{MA-bericht.tex} gilt diese Buildfolge:
 	\begin{itemize}
 	%%\renewcommand{\labelitemi}{$\triangleright$}
-		\item Satz mit \thisColor{\LaTeX}: bestimmt die verwendeten Quellen
-		\item Satz mit \thisColor{Biber} (holt die Quellen)
-		\item Satz mit \thisColor{\LaTeX}: erstellt das Quellenverzeichnis
-		\item (eventuell nochmals \thisColor{\LaTeX})
+		\item XeLaTeX: erzeugt die Hilfsdateien und ermittelt die Zitate
+		\item Biber \texttt{MA-bericht}: verarbeitet die Quellen aus \texttt{Quellen.bib}
+		\item \texttt{makeglossaries MA-bericht}: erstellt das Glossar
+		\item XeLaTeX zweimal: aktualisiert Quellenverzeichnis, Verweise und Seitenzahlen
 		
 	\end{itemize}
 }
