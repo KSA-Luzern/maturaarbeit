@@ -3,6 +3,8 @@
 % Hauptdatei des Berichts: aus diesem Ordner kompilieren
 % !TEX encoding = UTF-8 Unicode
 % Version 2022-12-10, C. von Arx
+% Adjusted 2024-11-20, R. Zuidema
+% Adjusted 2026-12-10, D. Gagulic
 
 \documentclass[12pt, german]{scrartcl}   % für deutsche MA
 %\documentclass[12pt, english]{scrartcl} % für englische MA 
@@ -18,7 +20,7 @@
 \def\maQuellendatei{Quellen.bib} % Name der Datei, welche die Quellen enthält
 %___________________________ 
 
-\usepackage{KSA-report}[2022/12/10]  % KSA Vorlage, enthält die gängigsten Pakete   
+\usepackage{KSA-bericht}[2026/12/10]  % KSA Vorlage, enthält die gängigsten Pakete   
 
 %___________________________ Definitionen von Glossar ________________________
 %\usepackage[]{glossaries}	        % keine Seitenangaben im Glossar, ohne separates Acronymverzeichnis
@@ -44,7 +46,7 @@
 %________________________ Titelseite _________________________________________
 \SimpleFrontPagefalse % wird auskommentiert für selbstgestaltetes Titelbild
 \ifSimpleFrontPage
-	\titlehead{\Large
+	\titlehead{\Large}
 	\begin{center}
 		\includegraphics[width=0.7\textwidth]\maTitelbild
 	\end{center}

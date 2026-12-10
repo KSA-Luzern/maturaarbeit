@@ -40,3 +40,6 @@ Thumbs.db
 *.acn
 *.acr
 *.alg
+*.dvi
+*.snm
+*.nav

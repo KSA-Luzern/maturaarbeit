@@ -1,51 +1,48 @@
 # Maturaarbeit – Schüler-Repository
 
-Diese Vorlage ist der Ausgangspunkt für das persönliche Repository einer Maturaarbeit an der Kantonsschule Alpenquai Luzern. Erstellt von Dario Gagulic.
-
-LaTeX Vorlage wurde erstellt und verwaltet von 2019 bis Juli 2023 von Christoph von Arx, ab Juli 2023 von Roel Zuidema.
-
+Diese Vorlage ist der Ausgangspunkt für das persönliche Repository einer Maturaarbeit an der Kantonsschule Alpenquai Luzern. 
 
 ## Schnellstart
 
-1. Kopiere dieses Repository in dein eigenes Projekt.
-2. Öffne zuerst diese README und passe die Angaben in `Bericht/metadata.tex` an.
-3. Bearbeite danach die Dateien im Ordner `Bericht/`.
-4. Kompiliere `Bericht/MA.tex` mit XeLaTeX. Für das Quellenverzeichnis und das Glossar werden zusätzlich Biber beziehungsweise die Glossar-Werkzeuge benötigt.
-5. Passe anschliessend `Praesentation/MAPraesentation.tex` an. Die Präsentation übernimmt ihre persönlichen Angaben ebenfalls aus `Bericht/metadata.tex`.
+1. Klonen Sie Ihr persönliches Repository welches für Sie erstellt wird.
+2. Lesen Sie das README aufmerksam durch und passen Sie die Angaben in `Bericht/metadata.tex` an.
+3. Bearbeiten Sie danach die Dateien im Ordner `Bericht/`.
+4. Kompilieren Sie `Bericht/MA-bericht.tex` mit XeLaTeX. Für das Quellenverzeichnis und das Glossar werden zusätzlich Biber beziehungsweise die Glossar-Werkzeuge benötigt.
+5. Passen Sie anschliessend `Praesentation/MA-praesentation.tex` an. Die Präsentation übernimmt Ihre persönlichen Angaben ebenfalls aus `Bericht/metadata.tex`.
 
 ## Die fünf wichtigsten Fragen
 
 ### 1. Was muss ich bearbeiten?
 
-Zuerst bearbeitest du:
+Zuerst bearbeiten Sie:
 
 - `Bericht/metadata.tex`: Titel, Name, Klasse, Betreuung, Leitfrage und weitere persönliche Angaben;
 - `Bericht/00-Abstract.tex`: Zusammenfassung der Arbeit;
-- `Bericht/01-Einleitung-Vorwort.tex` bis `Bericht/06-Reflexion-Ausblick.tex`: die Kapitel deiner Arbeit;
-- `Bericht/Quellen.bib`: deine verwendeten Quellen;
-- `Bericht/Glossar.tex`: Fachbegriffe und Abkürzungen, falls du ein Glossar brauchst;
-- `Praesentation/MAPraesentation.tex`: Inhalt deiner Präsentation;
-- `KI-DEKLARATION.md`: deinen Einsatz von KI.
+- `Bericht/01-Einleitung-Vorwort.tex` bis `Bericht/06-Reflexion-Ausblick.tex`: die Kapitel Ihrer Arbeit;
+- `Bericht/Quellen.bib`: Ihre verwendeten Quellen;
+- `Bericht/Glossar.tex`: Fachbegriffe und Abkürzungen, falls Sie ein Glossar brauchen;
+- `Praesentation/MA-praesentation.tex`: Inhalt Ihrer Präsentation;
+- `KI-DEKLARATION.md`: Ihren Einsatz von KI.
 
-`Bericht/MA.tex`, `Bericht/KSA-report.sty` und `Praesentation/KSA-beamer.sty` sind die technischen Vorlagen. Ändere sie nur, wenn du weisst, weshalb eine Änderung nötig ist.
+`Bericht/MA-bericht.tex`, `Bericht/KSA-bericht.sty` und `Praesentation/KSA-praesentation.sty` sind die technischen Vorlagen. Änderen Sie diese nur, wenn Sie wissen, weshalb eine Änderung nötig ist.
 
 ### 2. Was ist nur Demonstration?
 
 Die Kapiteldateien enthalten kurze Platzhalter und Kommentare, die zeigen, wo eigener Inhalt hingehört. `Bericht/tips.tex` ist eine optionale Hilfs- und Demonstrationsseite. Sie wird zunächst mit `\\include{tips}` eingebunden und kann später auskommentiert werden.
 
-Die Dateien in `Bericht/Bilder/` und `Praesentation/Bilder/` sind Vorlagen- und Logobilder. Verwende sie nur, wenn du sie brauchst.
+Die Dateien in `Bericht/Bilder/` und `Praesentation/Bilder/` sind Vorlagen- und Logobilder. Verwenden Sie diese nur, wenn sie benötigt sind.
 
 ### 3. Was darf gelöscht werden?
 
-Du darfst löschen oder auskommentieren:
+Sie dürfen löschen oder auskommentieren:
 
-- Kapiteldateien, die für dein Thema nicht sinnvoll sind – entferne dann auch den entsprechenden `\\include`-Befehl in `Bericht/MA.tex`;
+- Kapiteldateien, die für Ihr Thema nicht sinnvoll sind – entfernen Sie dann auch den entsprechenden `\\include`-Befehl in `Bericht/MA-bericht.tex`;
 - nicht benötigte Bilder;
-- `Bericht/tips.tex` oder den Eintrag `\\include{tips}`, sobald du die Hinweise nicht mehr brauchst;
-- den Ordner `Code/`, wenn deine Arbeit keinen eigenen Code enthält;
-- den Inhalt von `Experimente/`, wenn du dort keine Daten oder Versuche dokumentierst.
+- `Bericht/tips.tex` oder den Eintrag `\\include{tips}`, sobald Sie die Hinweise nicht mehr brauchen;
+- den Ordner `Code/`, wenn Ihre Arbeit keinen eigenen Code enthält;
+- den Inhalt von `Experimente/`, wenn Sie dort keine Daten oder Versuche dokumentieren.
 
-Nicht löschen solltest du `Bericht/MA.tex`, `Bericht/metadata.tex`, die benötigte Stil-Datei, `Quellen.bib` und `Glossar.tex`. Die beim Kompilieren entstehenden Dateien wie `.aux`, `.log`, `.bcf` oder `.pdf` sind keine Quelldateien und werden von Git ignoriert.
+Nicht löschen sollten Sie `Bericht/MA-bericht.tex`, `Bericht/metadata.tex`, die benötigte Stil-Datei, `Quellen.bib` und `Glossar.tex`. Die beim Kompilieren entstehenden Dateien wie `.aux`, `.log`, `.bcf` oder `.pdf` sind keine Quelldateien und werden von Git ignoriert.
 
 ### 4. Was gehört zum Bericht?
 
@@ -53,7 +50,7 @@ In den Bericht gehören die wissenschaftliche Arbeit und ihre Bestandteile:
 
 ```text
 Bericht/
-├── MA.tex                         # Hauptdatei
+├── MA-bericht.tex                 # Hauptdatei
 ├── metadata.tex                   # persönliche Angaben
 ├── 00-Abstract.tex                # Zusammenfassung
 ├── 01-Einleitung-Vorwort.tex
@@ -80,7 +77,7 @@ Die Kapitelstruktur ist fachneutral und nur ein anpassbarer Ausgangspunkt. Je na
 
 ### 5. Was gehört zur Präsentation?
 
-In `Praesentation/MAPraesentation.tex` gehört die Präsentation deiner eigenen Arbeit. Dazu gehören typischerweise:
+In `Praesentation/MA-praesentation.tex` gehört die Präsentation deiner eigenen Arbeit. Dazu gehören typischerweise:
 
 - Thema und Leitfrage;
 - Vorgehen und wichtigste Grundlagen;
@@ -88,7 +85,7 @@ In `Praesentation/MAPraesentation.tex` gehört die Präsentation deiner eigenen 
 - Schlussfolgerung und Ausblick;
 - persönliche Reflexion.
 
-Die Präsentation nutzt dieselbe `Bericht/metadata.tex` wie der Bericht. Wenn du Titel, Name, Klasse, Betreuung oder Datum dort änderst, stehen die Angaben beim nächsten Kompilieren auch in der Präsentation zur Verfügung. Präsentationsbilder werden unter `Praesentation/Bilder/` abgelegt.
+Die Präsentation nutzt dieselbe `Bericht/metadata.tex` wie der Bericht. Wenn Sie Titel, Name, Klasse, Betreuung oder Datum dort ändern, stehen die Angaben beim nächsten Kompilieren auch in der Präsentation zur Verfügung. Präsentationsbilder werden unter `Praesentation/Bilder/` abgelegt.
 
 ## Projektstruktur
 
@@ -109,15 +106,15 @@ Die Präsentation nutzt dieselbe `Bericht/metadata.tex` wie der Bericht. Wenn du
 
 ## Kompilieren
 
-Kompiliere den Bericht aus dem Ordner `Bericht/`, damit die relativen Bild- und Include-Pfade stimmen:
+Kompilieren Sie den Bericht aus dem Ordner `Bericht/`, damit die relativen Bild- und Include-Pfade stimmen:
 
 ```bash
 cd Bericht
-xelatex MA.tex
+xelatex MA-bericht.tex
 biber MA
 makeglossaries MA
-xelatex MA.tex
-xelatex MA.tex
+xelatex MA-bericht.tex
+xelatex MA-bericht.tex
 ```
 
 Je nach Installation können die Befehle über `latexmk` oder die entsprechenden Funktionen der verwendeten LaTeX-Umgebung ausgeführt werden. Für eine vollständige Kompilierung werden XeLaTeX, Biber und `makeglossaries` benötigt.
@@ -126,7 +123,7 @@ Die Präsentation wird aus ihrem eigenen Ordner kompiliert:
 
 ```bash
 cd Praesentation
-xelatex MAPraesentation.tex
+xelatex MA-praesentation.tex
 ```
 
 ## Quellen, Glossar und Bilder
