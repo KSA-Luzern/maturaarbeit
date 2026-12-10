@@ -174,14 +174,14 @@ KSA: Version vom 10.12.2022, C. von Arx
 \ifisBeamer
     \def\BILDER{../Bilder} % kann später neu definiert werden
 	\setbeamercovered{transparent}
-	\setbeamersize{sidebar width left=1.25cm}
+	\setbeamersize{sidebar width left=2cm}
 	\beamertemplatenavigationsymbolsempty
 	\useinnertheme{circles}
-	% 4:3 ratio (default
-	%\logo{\raisebox{0.6cm}{\includegraphics[width=1.25cm]{\BILDER kantonLu}}\hspace*{6.49cm}\raisebox{0.2cm}
 	%16:9 ratio
-	\logo{\raisebox{0.8cm}{\includegraphics[width=1.25cm]{\BILDER kantonLu}}\hspace*{9.63cm}\raisebox{0.2cm}
-	{\includegraphics[height=0.55cm]{\BILDER ksalpenquai}\qquad}}
+	\logo{
+%		\put(0,0){
+		\put(-.97\paperwidth,.86\paperheight){\includegraphics[height=0.053\paperheight]{\BILDER Logo_KTLU_blau-schwarz}}
+	}
 	%\setbeamercolor{item}{fg=\myColor!70!black}
 \else
 %_______________________________________________________
@@ -204,10 +204,10 @@ KSA: Version vom 10.12.2022, C. von Arx
 \newlength{\halbeSeite}
 \setlength{\halbeSeite}{0.5\paperheight}
 \newlength{\hkantonslogo}
-\setlength{\hkantonslogo}{19.05cm}
+\setlength{\hkantonslogo}{1.5cm}
 
 \newlength{\poskantonslogo}
-\setlength{\poskantonslogo}{-1\hkantonslogo}
+\setlength{\poskantonslogo}{-2\hkantonslogo}
 \addtolength{\poskantonslogo}{\paperheight}
 
 \newlength{\inhaltsbox}
@@ -237,7 +237,7 @@ KSA: Version vom 10.12.2022, C. von Arx
 	}%
 \posstrut
 \parbox[t][0pt]{0pt} % Kantonslogo
-    {\raisebox{\poskantonslogo}{\includegraphics[height=\hkantonslogo,keepaspectratio]{\BILDER kantonLu}}
+    {\raisebox{\poskantonslogo}{\includegraphics[height=\hkantonslogo,keepaspectratio]{\BILDER Logo_KTLU_blau-weiss}}
     }%
 \negstrut%
 %
