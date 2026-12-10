@@ -43,3 +43,5 @@ Thumbs.db
 *.dvi
 *.snm
 *.nav
+*.synctex
+*.synctex(busy)
